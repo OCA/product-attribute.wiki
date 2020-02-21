@@ -4,7 +4,7 @@ https://github.com/OCA/maintainer-tools/wiki/Migration-to-version-13.0
 # Modules to migrate
 * [ ]  base_product_mass_addition
 * [ ]  packaging_uom
-* [ ]  product_assortment - By @Laurent-Corron - #517
+* [ ]  product_assortment - By @Laurent-Corron - [#517](https://github.com/OCA/product-attribute/pull/517)
 * [x]  product_brand - By @smurf-U - [OCA/brand#11](https://github.com/OCA/brand/pull/11)
 * [x]  product_code_unique - By @rven - #510
 * [x]  product_cost_security - By @sergio-teruel - #560
